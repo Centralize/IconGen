@@ -1,0 +1,27 @@
+[package]
+name = "icongen"
+version = "0.1.0"
+edition = "2021"
+description = "Icon Generator with editor: themed icons, pixel painting, PNG and ICO export"
+
+[[bin]]
+name = "icongen"
+path = "src/main.rs"
+
+[dependencies]
+eframe = "0.33.3"
+tiny-skia = "0.11.4"
+png = "0.17"
+rfd = "0.15"
+fastrand = "2"
+ttf-parser = "0.25"
+
+[target.'cfg(target_os = "macos")'.dependencies]
+winit = "0.30"
+
+# Rendering is done in software, so keep the everyday (debug) build fast at runtime too.
+[profile.dev]
+opt-level = 2
+
+[profile.dev.package."*"]
+opt-level = 3
