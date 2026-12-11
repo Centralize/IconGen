@@ -1,4 +1,4 @@
-Copyright (c) 2026 Mikkel Kaas
+Copyright (c) 2026 OPNLAB. All rights reserved.
 
 
 
