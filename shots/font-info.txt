@@ -1,0 +1,26 @@
+icons: 2276  categories: ["Action", "Alert", "Audio & video", "Communication", "Content", "Device", "Editor", "File", "Hardware", "Home", "Image", "Maps", "Navigation", "Notification", "Other", "Places", "Search", "Social", "Toggle"]
+Filled: upm=512 asc=512 desc=0 glyphs=2229 glyf=true cff=false colr=false icons=2234
+   home: cp=e88a gid=863 adv=Some(512) bbox=Some(Rect { x_min: 43, y_min: 85, x_max: 469, y_max: 448 }) contours=1 layers=[]
+   favorite: cp=e87d gid=850 adv=Some(512) bbox=Some(Rect { x_min: 43, y_min: 57, x_max: 469, y_max: 448 }) contours=1 layers=[]
+   settings: cp=e8b8 gid=908 adv=Some(512) bbox=Some(Rect { x_min: 45, y_min: 43, x_max: 467, y_max: 469 }) contours=2 layers=[]
+   lightbulb: cp=e0f0 gid=188 adv=Some(512) bbox=Some(Rect { x_min: 107, y_min: 43, x_max: 405, y_max: 469 }) contours=2 layers=[]
+Outlined: upm=512 asc=512 desc=0 glyphs=2183 glyf=false cff=true colr=false icons=2195
+   home: cp=e88a gid=942 adv=Some(512) bbox=Some(Rect { x_min: 43, y_min: 85, x_max: 469, y_max: 448 }) contours=2 layers=[]
+   favorite: cp=e87d gid=719 adv=Some(512) bbox=Some(Rect { x_min: 43, y_min: 57, x_max: 469, y_max: 448 }) contours=1 layers=[]
+   settings: cp=e8b8 gid=1661 adv=Some(512) bbox=Some(Rect { x_min: 47, y_min: 43, x_max: 465, y_max: 469 }) contours=4 layers=[]
+   lightbulb: cp=e0f0 gid=1063 adv=Some(512) bbox=Some(Rect { x_min: 107, y_min: 43, x_max: 405, y_max: 469 }) contours=3 layers=[]
+Rounded: upm=512 asc=512 desc=0 glyphs=2188 glyf=false cff=true colr=false icons=2200
+   home: cp=e88a gid=942 adv=Some(512) bbox=Some(Rect { x_min: 56, y_min: 85, x_max: 456, y_max: 442 }) contours=1 layers=[]
+   favorite: cp=e87d gid=719 adv=Some(512) bbox=Some(Rect { x_min: 40, y_min: 68, x_max: 472, y_max: 465 }) contours=1 layers=[]
+   settings: cp=e8b8 gid=1666 adv=Some(512) bbox=Some(Rect { x_min: 46, y_min: 43, x_max: 466, y_max: 469 }) contours=2 layers=[]
+   lightbulb: cp=e0f0 gid=1066 adv=Some(512) bbox=Some(Rect { x_min: 96, y_min: 43, x_max: 416, y_max: 469 }) contours=3 layers=[]
+Sharp: upm=512 asc=512 desc=0 glyphs=2188 glyf=false cff=true colr=false icons=2200
+   home: cp=e88a gid=942 adv=Some(512) bbox=Some(Rect { x_min: 43, y_min: 85, x_max: 469, y_max: 448 }) contours=1 layers=[]
+   favorite: cp=e87d gid=719 adv=Some(512) bbox=Some(Rect { x_min: 43, y_min: 57, x_max: 469, y_max: 448 }) contours=1 layers=[]
+   settings: cp=e8b8 gid=1666 adv=Some(512) bbox=Some(Rect { x_min: 45, y_min: 43, x_max: 467, y_max: 469 }) contours=2 layers=[]
+   lightbulb: cp=e0f0 gid=1066 adv=Some(512) bbox=Some(Rect { x_min: 96, y_min: 43, x_max: 416, y_max: 469 }) contours=3 layers=[]
+Two tone: upm=512 asc=512 desc=0 glyphs=5011 glyf=false cff=true colr=true icons=2238
+   home: cp=e88a gid=954 adv=Some(512) bbox=Some(Rect { x_min: 43, y_min: 85, x_max: 469, y_max: 448 }) contours=2 layers=[(GlyphId(3403), RgbaColor { red: 0, green: 0, blue: 0, alpha: 255 }), (GlyphId(3404), RgbaColor { red: 0, green: 0, blue: 0, alpha: 76 })]
+   favorite: cp=e87d gid=731 adv=Some(512) bbox=Some(Rect { x_min: 43, y_min: 57, x_max: 469, y_max: 448 }) contours=2 layers=[(GlyphId(3132), RgbaColor { red: 0, green: 0, blue: 0, alpha: 76 }), (GlyphId(3133), RgbaColor { red: 0, green: 0, blue: 0, alpha: 255 })]
+   settings: cp=e8b8 gid=1678 adv=Some(512) bbox=Some(Rect { x_min: 47, y_min: 43, x_max: 465, y_max: 469 }) contours=4 layers=[(GlyphId(4342), RgbaColor { red: 0, green: 0, blue: 0, alpha: 76 }), (GlyphId(4343), RgbaColor { red: 0, green: 0, blue: 0, alpha: 255 })]
+   lightbulb: cp=e0f0 gid=1078 adv=Some(512) bbox=Some(Rect { x_min: 96, y_min: 43, x_max: 416, y_max: 469 }) contours=4 layers=[(GlyphId(3559), RgbaColor { red: 0, green: 0, blue: 0, alpha: 76 }), (GlyphId(3560), RgbaColor { red: 0, green: 0, blue: 0, alpha: 255 })]
